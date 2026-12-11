@@ -1,0 +1,26 @@
+
+.localheader {
+    width: 100%;
+    height: 60px;
+    background-color: #065a40;
+    display: flex; /*ativa o container flex*/
+    align-items: center; /*alinha os itens no centro verticalmente*/
+
+}
+
+.localNav {
+    display: flex;
+    justify-content: space-between; /*distribui os itens igualmente com espaço entre eles*/
+    width: 100%;
+    padding: 0 20px; /*adiciona espaçamento interno nas laterais*/
+    align-items: center; /*alinha os itens no centro verticalmente*/
+    width: 95%;
+
+}
+
+.localLinks {
+    
+    display: flex;
+    color: rgb(112, 8, 8);
+
+}
