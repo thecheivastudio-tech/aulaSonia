@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './avatar.css',
   templateUrl: './avatar.html',
 })
-export class Avatar {}
+export class Avatar {
+
+  nome: string = 'Iva';
+
+  signOut() {
+    console.log('Deslogado....');
+  }
+}

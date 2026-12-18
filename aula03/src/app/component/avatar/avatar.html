@@ -1,1 +1,13 @@
-<p>avatar works!</p>
+<div class="avatar-container">
+    <!-- 1o filho -->
+    <!-- depois de pesquisar a imagem, ela aparece com o path completo. apos importá-la, já nao é necessário o /plublic, pode-se apagar -->
+  <img class="localAvatar" src="/avatar.jpg" alt="Avatar">
+ 
+<!-- 2o filho -->
+ <span class="localName">{{ this.nome }}</span>
+
+ <!-- 3o filho 
+  evento de clique -->
+<button (click)="signOut()">Sign out</button>
+  
+</div>
