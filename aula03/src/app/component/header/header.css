@@ -1,8 +1,8 @@
 
 .localheader {
     width: 100%;
-    height: 60px;
-    background-color: #065a40;
+    
+    background: linear-gradient(135deg, #0a3024, #0a8a5f);
     display: flex; /*ativa o container flex*/
     align-items: center; /*alinha os itens no centro verticalmente*/
 
@@ -18,9 +18,53 @@
 
 }
 
-.localLinks {
-    
+.localLinks{
     display: flex;
-    color: rgb(112, 8, 8);
+   
+}
 
+
+.localLinks a {
+    
+   margin-right: 15px;/*adiciona espaçamento entre os links*/
+    color: rgb(206, 88, 88);
+    text-decoration: none; /*remove o sublinhado dos links*/
+}
+
+/* Adiciona um efeito de transição suave para a cor do link */
+ .localLinks a:hover { 
+    color: rgb(255, 255, 255);  
+  }  
+
+@media (max-width: 768px) {
+.localheader {
+    padding: 10px 0; /*adiciona espaçamento interno superior e inferior*/
+}
+.localLinks a { 
+  margin: right 10px; /*adiciona espaçamento entre os links*/
+    font-size: 0.9 rem; /*diminui o tamanho da fonte dos links*/
+}
+}
+
+   /* configuraçao para dispsitivos moveis */
+@media (max-width: 480px) {
+
+    .localheader {
+      padding: 0 10px;  /*gera um espaçamento interno na caixa "0" é superior inferior e "1o" é esq. dir.*/
+    }
+
+.localNav {
+flex-direction: column; /*altera a direção dos itens para coluna*/
+   gap: 10px; /*adiciona espaçamento entre os itens*/
+    max-width: 18vh; /*garante que a largura máxima seja 100%*/
+}
+
+.localLinks { 
+    flex-direction: column; /*altera a direção dos links para coluna*/
+    align-items: center; /*alinha os links no centro horizontalmente*/
+  }  
+
+  .localLinks a { 
+  margin: 5px 0; /*adiciona espacamento 5 superior einfreior e 0 é espaço esq. dir.*/
+  }  
 }
