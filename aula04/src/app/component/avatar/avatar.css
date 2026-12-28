@@ -1,0 +1,33 @@
+.avatar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  .localAvatar {
+    width: 30%;
+    aspect-ratio: 1 / 1;
+
+    /* fazer  bolinha do avatar */
+    border-radius: 50%
+    
+  }
+  
+    .localName {
+        font-size: 0.9rem;
+        font-weight: bold;
+        color: #8d2222;
+        margin-left: 10px;
+    }
+ 
+    /*direto na tag nao preciso por o ponto */
+button {
+    padding: 5px 10px;
+    margin-left: 10px;
+   /* mudando o cursor */
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #05362c;
+    color: white;
+   }
+
+}
